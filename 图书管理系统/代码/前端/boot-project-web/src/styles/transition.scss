@@ -1,0 +1,176 @@
+// 全局过渡动画样式
+
+// 定义常用的动画曲线
+$ease-out-circ: cubic-bezier(0.075, 0.82, 0.165, 1);
+$ease-out-expo: cubic-bezier(0.19, 1, 0.22, 1);
+$ease-in-out-quad: cubic-bezier(0.455, 0.03, 0.515, 0.955);
+
+/* 基础淡入淡出效果 */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s $ease-out-circ;
+}
+
+.fade-enter,
+.fade-leave-active {
+  opacity: 0;
+}
+
+/* 带位移的淡入淡出效果 */
+.fade-transform-leave-active,
+.fade-transform-enter-active {
+  transition: all 0.4s $ease-out-expo;
+}
+
+.fade-transform-enter {
+  opacity: 0;
+  transform: translateX(-20px);
+}
+
+.fade-transform-leave-to {
+  opacity: 0;
+  transform: translateX(20px);
+}
+
+/* 面包屑导航过渡效果 */
+.breadcrumb-enter-active,
+.breadcrumb-leave-active {
+  transition: all 0.4s $ease-in-out-quad;
+}
+
+.breadcrumb-enter,
+.breadcrumb-leave-active {
+  opacity: 0;
+  transform: translateX(15px);
+}
+
+.breadcrumb-move {
+  transition: all 0.4s $ease-in-out-quad;
+}
+
+.breadcrumb-leave-active {
+  position: absolute;
+}
+
+/* 缩放过渡效果 */
+.scale-enter-active,
+.scale-leave-active {
+  transition: all 0.4s $ease-out-expo;
+}
+
+.scale-enter,
+.scale-leave-to {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+/* 从上方滑入效果 */
+.slide-down-enter-active,
+.slide-down-leave-active {
+  transition: all 0.4s $ease-out-circ;
+}
+
+.slide-down-enter,
+.slide-down-leave-to {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+/* 从下方滑入效果 */
+.slide-up-enter-active,
+.slide-up-leave-active {
+  transition: all 0.4s $ease-out-circ;
+}
+
+.slide-up-enter,
+.slide-up-leave-to {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* 列表项过渡效果 */
+.list-item-enter-active,
+.list-item-leave-active {
+  transition: all 0.4s $ease-in-out-quad;
+}
+
+.list-item-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.list-item-leave-to {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+.list-item-move {
+  transition: transform 0.4s $ease-in-out-quad;
+}
+
+/* 卡片过渡效果 */
+.card-enter-active,
+.card-leave-active {
+  transition: all 0.4s $ease-out-expo;
+}
+
+.card-enter {
+  opacity: 0;
+  transform: translateY(30px) scale(0.95);
+}
+
+.card-leave-to {
+  opacity: 0;
+  transform: translateY(-30px) scale(0.95);
+}
+
+/* 抽屉过渡效果 */
+.drawer-right-enter-active,
+.drawer-right-leave-active {
+  transition: all 0.4s $ease-out-circ;
+}
+
+.drawer-right-enter,
+.drawer-right-leave-to {
+  opacity: 0;
+  transform: translateX(100%);
+}
+
+.drawer-left-enter-active,
+.drawer-left-leave-active {
+  transition: all 0.4s $ease-out-circ;
+}
+
+.drawer-left-enter,
+.drawer-left-leave-to {
+  opacity: 0;
+  transform: translateX(-100%);
+}
+
+/* 弹出对话框效果 */
+.dialog-fade-enter-active,
+.dialog-fade-leave-active {
+  transition: all 0.3s $ease-out-expo;
+}
+
+.dialog-fade-enter,
+.dialog-fade-leave-to {
+  opacity: 0;
+  transform: scale(0.95);
+}
+
+/* 页面切换效果 */
+.page-enter-active,
+.page-leave-active {
+  transition: all 0.5s $ease-out-expo;
+}
+
+.page-enter {
+  opacity: 0;
+  transform: translateX(-30px);
+}
+
+.page-leave-to {
+  opacity: 0;
+  transform: translateX(30px);
+}

@@ -1,0 +1,317 @@
+#app {
+  .main-container {
+    min-height: 100%;
+    transition: margin-left 0.3s ease;
+    margin-left: $sideBarWidth;
+    position: relative;
+    background-color: #f5f7fa;
+  }
+
+  .sidebar-container {
+    transition: width 0.3s ease;
+    width: $sideBarWidth !important;
+    background-color: $menuBg;
+    height: 100%;
+    position: fixed;
+    font-size: 0px;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1001;
+    overflow: hidden;
+    box-shadow: 2px 0 8px 0 rgba(29, 35, 41, 0.05);
+
+    // 添加侧边栏顶部的装饰线
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #1890ff, #52c41a);
+      z-index: 1002;
+    }
+
+    // reset element-ui css
+    .horizontal-collapse-transition {
+      transition: 0s width ease-in-out, 0s padding-left ease-in-out, 0s padding-right ease-in-out;
+    }
+
+    .scrollbar-wrapper {
+      overflow-x: hidden !important;
+    }
+
+    .el-scrollbar__bar.is-vertical {
+      right: 0px;
+      width: 4px; // 更细的滚动条
+    }
+
+    .el-scrollbar {
+      height: 100%;
+    }
+
+    &.has-logo {
+      .el-scrollbar {
+        height: calc(100% - 50px);
+      }
+    }
+
+    .is-horizontal {
+      display: none;
+    }
+
+    a {
+      display: inline-block;
+      width: 100%;
+      overflow: hidden;
+      text-decoration: none; // 移除下划线
+    }
+
+    .svg-icon {
+      margin-right: 16px;
+      transition: all 0.3s;
+    }
+
+    .sub-el-icon {
+      margin-right: 12px;
+      margin-left: -2px;
+      transition: all 0.3s;
+    }
+
+    .el-menu {
+      border: none;
+      height: 100%;
+      width: 100% !important;
+      font-size: 14px; // 设置字体大小
+    }
+
+    // 菜单项样式
+    .el-menu-item {
+      height: 50px;
+      line-height: 50px;
+      padding: 0 20px !important;
+      margin: 4px 0;
+      border-radius: 4px;
+      transition: all 0.3s ease;
+
+      &.is-active {
+        background-color: $menuHover !important;
+        color: $menuActiveText !important;
+        font-weight: 600;
+        position: relative;
+
+        // 活动状态左侧指示条
+        &::before {
+          content: '';
+          position: absolute;
+          left: 0;
+          top: 0;
+          bottom: 0;
+          width: 3px;
+          background-color: $menuActiveText;
+          border-radius: 0 2px 2px 0;
+        }
+      }
+    }
+
+    // menu hover
+    .submenu-title-noDropdown,
+    .el-submenu__title {
+      height: 50px;
+      line-height: 50px;
+      padding: 0 20px !important;
+      margin: 4px 0;
+      border-radius: 4px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background-color: $menuHover !important;
+      }
+    }
+
+    .is-active > .el-submenu__title {
+      color: $subMenuActiveText !important;
+      font-weight: 600;
+    }
+
+    & .nest-menu .el-submenu > .el-submenu__title,
+    & .el-submenu .el-menu-item {
+      min-width: $sideBarWidth !important;
+      background-color: $subMenuBg !important;
+      padding-left: 40px !important; // 子菜单缩进
+      margin: 4px 8px;
+      border-radius: 4px;
+
+      &:hover {
+        background-color: $subMenuHover !important;
+      }
+
+      &.is-active {
+        background-color: $subMenuHover !important;
+        color: $menuActiveText !important;
+        font-weight: 600;
+
+        // 活动状态左侧指示条
+        &::before {
+          content: '';
+          position: absolute;
+          left: 0;
+          top: 0;
+          bottom: 0;
+          width: 3px;
+          background-color: $menuActiveText;
+          border-radius: 0 2px 2px 0;
+        }
+      }
+    }
+  }
+
+  .hideSidebar {
+    .sidebar-container {
+      width: 54px !important;
+      box-shadow: 1px 0 6px 0 rgba(29, 35, 41, 0.05);
+    }
+
+    .main-container {
+      margin-left: 54px;
+    }
+
+    .submenu-title-noDropdown {
+      padding: 0 !important;
+      position: relative;
+
+      .el-tooltip {
+        padding: 0 !important;
+
+        .svg-icon {
+          margin-left: 20px;
+        }
+
+        .sub-el-icon {
+          margin-left: 19px;
+        }
+      }
+    }
+
+    .el-submenu {
+      overflow: hidden;
+
+      & > .el-submenu__title {
+        padding: 0 !important;
+
+        .svg-icon {
+          margin-left: 20px;
+        }
+
+        .sub-el-icon {
+          margin-left: 19px;
+        }
+
+        .el-submenu__icon-arrow {
+          display: none;
+        }
+      }
+    }
+
+    .el-menu--collapse {
+      .el-submenu {
+        & > .el-submenu__title {
+          & > span {
+            height: 0;
+            width: 0;
+            overflow: hidden;
+            visibility: hidden;
+            display: inline-block;
+          }
+        }
+      }
+    }
+  }
+
+  .el-menu--collapse .el-menu .el-submenu {
+    min-width: $sideBarWidth !important;
+  }
+
+  // mobile responsive
+  .mobile {
+    .main-container {
+      margin-left: 0px;
+    }
+
+    .sidebar-container {
+      transition: transform 0.3s ease;
+      width: $sideBarWidth !important;
+    }
+
+    &.hideSidebar {
+      .sidebar-container {
+        pointer-events: none;
+        transition-duration: 0.3s;
+        transform: translate3d(-$sideBarWidth, 0, 0);
+      }
+    }
+  }
+
+  .withoutAnimation {
+    .main-container,
+    .sidebar-container {
+      transition: none;
+    }
+  }
+}
+
+// when menu collapsed
+.el-menu--vertical {
+  & > .el-menu {
+    .svg-icon {
+      margin-right: 16px;
+    }
+    .sub-el-icon {
+      margin-right: 12px;
+      margin-left: -2px;
+    }
+  }
+
+  // 弹出菜单样式
+  .el-menu--popup {
+    border-radius: 4px;
+    padding: 5px 0;
+    box-shadow: 0 2px 12px 0 rgba(0, 0, 0, 0.1);
+  }
+
+  .nest-menu .el-submenu > .el-submenu__title,
+  .el-menu-item {
+    height: 40px;
+    line-height: 40px;
+
+    &:hover {
+      background-color: $menuHover !important;
+    }
+
+    &.is-active {
+      color: $menuActiveText !important;
+      font-weight: 600;
+    }
+  }
+
+  // the scroll bar appears when the subMenu is too long
+  > .el-menu--popup {
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+    border-radius: 4px;
+
+    &::-webkit-scrollbar-track-piece {
+      background: #f5f7fa;
+    }
+
+    &::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: #c0c4cc;
+      border-radius: 20px;
+    }
+  }
+}

@@ -1,0 +1,29 @@
+// 侧边栏样式变量定义
+$menuText: #020202;  // 菜单默认文字颜色（黑色）
+$menuActiveText:#409EFF;  // 菜单激活项文字颜色（Element UI蓝色）
+$subMenuActiveText: #345666;  // 子菜单激活项文字颜色（深青色）参考Element UI issue #12951
+
+// 背景色变量
+$menuBg: #b6e8ff;  // 主菜单背景色（浅绿色）
+$menuHover: #74c1ed;  // 主菜单悬停背景色（更浅的绿色）
+
+$subMenuBg: #ceeeff;  // 子菜单背景色（亮绿色）
+$subMenuHover: #61c8f8;  // 子菜单悬停背景色（橄榄绿）
+
+$sideBarWidth: 210px;  // 侧边栏宽度（默认展开状态）
+
+/*
+ * :export指令是Webpack的特殊语法
+ * 用于将Sass变量导出到JavaScript中使用
+ * 参考：https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass
+ */
+:export {
+  menuText: $menuText;  // 导出菜单文字颜色
+  menuActiveText: $menuActiveText;  // 导出激活菜单文字颜色
+  subMenuActiveText: $subMenuActiveText;  // 导出子菜单激活文字颜色
+  menuBg: $menuBg;  // 导出主菜单背景色
+  menuHover: $menuHover;  // 导出菜单悬停背景色
+  subMenuBg: $subMenuBg;  // 导出子菜单背景色
+  subMenuHover: $subMenuHover;  // 导出子菜单悬停背景色
+  sideBarWidth: $sideBarWidth;  // 导出侧边栏宽度
+}

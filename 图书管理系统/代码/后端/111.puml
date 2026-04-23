@@ -1,0 +1,66 @@
+@startuml
+title 管理员页面时序图
+
+actor Admin
+participant Dashboard
+participant "SystemMgr" as System
+participant "ReaderMgr" as Reader
+participant "BookMgr" as Book
+participant "BorrowMgr" as Borrow
+participant "NoticeMgr" as Notice
+
+Admin -> Dashboard: 登录
+Dashboard --> Admin: 显示管理菜单
+
+== 系统管理 ==
+Admin -> System: 进入用户管理
+System -> System: 加载用户列表
+System --> Admin: 显示用户列表
+Admin -> System: 编辑用户
+System -> System: 保存修改
+System --> Admin: 操作反馈
+
+Admin -> System: 进入角色管理
+System -> System: 加载角色列表
+System --> Admin: 显示角色列表
+Admin -> System: 配置权限
+System -> System: 保存配置
+System --> Admin: 操作反馈
+
+== 读者管理 ==
+Admin -> Reader: 进入读者管理
+Reader -> Reader: 加载读者列表
+Reader --> Admin: 显示读者列表
+Admin -> Reader: 审核申请
+Reader -> Reader: 处理审核
+Reader --> Admin: 操作反馈
+
+== 图书管理 ==
+Admin -> Book: 进入分类管理
+Book -> Book: 加载分类树
+Book --> Admin: 显示分类树
+Admin -> Book: 编辑分类
+Book -> Book: 保存分类
+Book --> Admin: 操作反馈
+
+Admin -> Book: 进入图书列表
+Book -> Book: 加载图书列表
+Book --> Admin: 显示图书列表
+Admin -> Book: 编辑图书
+Book -> Book: 保存图书
+Book --> Admin: 操作反馈
+
+== 借阅管理 ==
+Admin -> Borrow: 处理借书申请
+Borrow -> Borrow: 处理借阅
+Borrow --> Admin: 操作结果
+
+Admin -> Borrow: 处理还书
+Borrow -> Borrow: 更新状态
+Borrow --> Admin: 操作结果
+
+== 公告管理 ==
+Admin -> Notice: 发布公告
+Notice -> Notice: 保存公告
+Notice --> Admin: 发布结果
+@enduml

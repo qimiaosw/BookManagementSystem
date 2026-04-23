@@ -1,0 +1,1445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotWebChatHistory">
+    <option name="currentConversation">
+      <WebConversation>
+        <option name="session">
+          <ChatSession>
+            <option name="messages">
+              <list>
+                <UIChatMessage>
+                  <option name="changeToOptimize" value="true" />
+                  <option name="command" value="fix" />
+                  <option name="content" value="修复报错:&#10;org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.itmk.BooksApplication]; nested exception is org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'borrowBookController' for bean class [com.itmk.web.book_borrow.service.impl.BorrowBookController] conflicts with existing, non-compatible bean definition of same name and class [com.itmk.web.book_borrow.controller.BorrowBookController]&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:189)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:331)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:247)&#10;&#9;at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:311)&#10;&#9;at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:112)&#10;&#9;at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:746)&#10;&#9;at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:564)&#10;&#9;at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:144)&#10;&#9;at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:769)&#10;&#9;at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:761)&#10;&#9;at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:426)&#10;&#9;at org.springframework.boot.SpringApplication.run(SpringApplication.java:326)&#10;&#9;at org.springframework.boot.SpringApplication.run(SpringApplication.java:1313)&#10;&#9;at org.springframework.boot.SpringApplication.run(SpringApplication.java:1302)&#10;&#9;at com.itmk.BooksApplication.main(BooksApplication.java:9)&#10;Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'borrowBookController' for bean class [com.itmk.web.book_borrow.service.impl.BorrowBookController] conflicts with existing, non-compatible bean definition of same name and class [com.itmk.web.book_borrow.controller.BorrowBookController]&#10;&#9;at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:349)&#10;&#9;at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:287)&#10;&#9;at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:132)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:296)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:250)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:207)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:175)&#10;&#9;... 14 common frames omitted&#10;代码上下文:&#10;```java&#10;public static void main(String[] args) {&#10;    SpringApplication.run(BooksApplication.class,args);&#10;}&#10;```" />
+                  <option name="cost" value="0" />
+                  <option name="createdAt" value="1750217542198" />
+                  <option name="localReferences">
+                    <list>
+                      <LocalReferences>
+                        <option name="isRequestStage" value="true" />
+                        <option name="range">
+                          <RefRange />
+                        </option>
+                        <option name="uri" value="{&quot;path&quot;:&quot;file:///E:/课程设计/图书馆借阅系统/代码/后端/itmk-base-parent/itmk-base-web/src/main/java/com/itmk/web/book_borrow/service/impl/BorrowBookController.java&quot;}" />
+                      </LocalReferences>
+                    </list>
+                  </option>
+                  <option name="parser">
+                    <SimpleMarkdownStreamParser>
+                      <option name="columns">
+                        <list>
+                          <option value="4" />
+                          <option value="490" />
+                          <option value="107" />
+                          <option value="144" />
+                          <option value="149" />
+                          <option value="159" />
+                          <option value="148" />
+                          <option value="134" />
+                          <option value="110" />
+                          <option value="135" />
+                          <option value="81" />
+                          <option value="81" />
+                          <option value="88" />
+                          <option value="77" />
+                          <option value="78" />
+                          <option value="78" />
+                          <option value="58" />
+                          <option value="352" />
+                          <option value="128" />
+                          <option value="120" />
+                          <option value="117" />
+                          <option value="129" />
+                          <option value="127" />
+                          <option value="107" />
+                          <option value="107" />
+                          <option value="28" />
+                          <option value="5" />
+                          <option value="6" />
+                          <option value="39" />
+                          <option value="54" />
+                          <option value="0" />
+                        </list>
+                      </option>
+                      <option name="content" value="修复报错:&#10;org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.itmk.BooksApplication]; nested exception is org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'borrowBookController' for bean class [com.itmk.web.book_borrow.service.impl.BorrowBookController] conflicts with existing, non-compatible bean definition of same name and class [com.itmk.web.book_borrow.controller.BorrowBookController]&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:189)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:331)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:247)&#10;&#9;at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:311)&#10;&#9;at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:112)&#10;&#9;at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:746)&#10;&#9;at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:564)&#10;&#9;at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:144)&#10;&#9;at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:769)&#10;&#9;at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:761)&#10;&#9;at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:426)&#10;&#9;at org.springframework.boot.SpringApplication.run(SpringApplication.java:326)&#10;&#9;at org.springframework.boot.SpringApplication.run(SpringApplication.java:1313)&#10;&#9;at org.springframework.boot.SpringApplication.run(SpringApplication.java:1302)&#10;&#9;at com.itmk.BooksApplication.main(BooksApplication.java:9)&#10;Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'borrowBookController' for bean class [com.itmk.web.book_borrow.service.impl.BorrowBookController] conflicts with existing, non-compatible bean definition of same name and class [com.itmk.web.book_borrow.controller.BorrowBookController]&#10;&#9;at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:349)&#10;&#9;at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:287)&#10;&#9;at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:132)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:296)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:250)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:207)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:175)&#10;&#9;... 14 common frames omitted&#10;代码上下文:&#10;```java&#10;public static void main(String[] args) {&#10;    SpringApplication.run(BooksApplication.class,args);&#10;}&#10;```" />
+                      <option name="nodes">
+                        <list>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="修复报错:" />
+                            <option name="contentId" value="-1873152921" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.itmk.BooksApplication]; nested exception is org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'borrowBookController' for bean class [com.itmk.web.book_borrow.service.impl.BorrowBookController] conflicts with existing, non-compatible bean definition of same name and class [com.itmk.web.book_borrow.controller.BorrowBookController]" />
+                            <option name="contentId" value="704911045" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:189)" />
+                            <option name="contentId" value="-2044596593" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:331)" />
+                            <option name="contentId" value="-1843579044" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:247)" />
+                            <option name="contentId" value="-816746782" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:311)" />
+                            <option name="contentId" value="-1156127288" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:112)" />
+                            <option name="contentId" value="-990315771" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:746)" />
+                            <option name="contentId" value="746978244" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:564)" />
+                            <option name="contentId" value="-1494853230" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:144)" />
+                            <option name="contentId" value="-1681397206" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:769)" />
+                            <option name="contentId" value="1698046035" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:761)" />
+                            <option name="contentId" value="1698045787" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:426)" />
+                            <option name="contentId" value="1754138502" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.boot.SpringApplication.run(SpringApplication.java:326)" />
+                            <option name="contentId" value="1458016550" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.boot.SpringApplication.run(SpringApplication.java:1313)" />
+                            <option name="contentId" value="-2047948911" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.boot.SpringApplication.run(SpringApplication.java:1302)" />
+                            <option name="contentId" value="-2047949903" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at com.itmk.BooksApplication.main(BooksApplication.java:9)" />
+                            <option name="contentId" value="698873179" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'borrowBookController' for bean class [com.itmk.web.book_borrow.service.impl.BorrowBookController] conflicts with existing, non-compatible bean definition of same name and class [com.itmk.web.book_borrow.controller.BorrowBookController]" />
+                            <option name="contentId" value="146344154" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:349)" />
+                            <option name="contentId" value="1951225003" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:287)" />
+                            <option name="contentId" value="923651685" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:132)" />
+                            <option name="contentId" value="-1549814725" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:296)" />
+                            <option name="contentId" value="1016533375" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:250)" />
+                            <option name="contentId" value="350785942" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:207)" />
+                            <option name="contentId" value="-2044574552" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:175)" />
+                            <option name="contentId" value="-2044597678" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;... 14 common frames omitted" />
+                            <option name="contentId" value="-537883389" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="代码上下文:" />
+                            <option name="contentId" value="1561974546" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="public static void main(String[] args) {&#10;    SpringApplication.run(BooksApplication.class,args);&#10;}&#10;" />
+                            <option name="contentId" value="153507078" />
+                            <option name="expectEnding" value="```" />
+                            <option name="language" value="java" />
+                            <option name="settled" value="false" />
+                            <option name="type" value="code-block" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                        </list>
+                      </option>
+                      <option name="parserState">
+                        <ParserState>
+                          <option name="line" value="31" />
+                          <option name="column" value="2" />
+                          <option name="offset" value="3505" />
+                          <option name="closing" value="true" />
+                          <option name="innerBlock" value="1" />
+                          <option name="moveCursor" value="true" />
+                        </ParserState>
+                      </option>
+                    </SimpleMarkdownStreamParser>
+                  </option>
+                  <option name="range">
+                    <CodeActionChatRequestRange>
+                      <option name="start">
+                        <CodeActionChatRequestRangePosition />
+                      </option>
+                      <option name="end">
+                        <CodeActionChatRequestRangePosition>
+                          <option name="character" value="10000" />
+                        </CodeActionChatRequestRangePosition>
+                      </option>
+                    </CodeActionChatRequestRange>
+                  </option>
+                  <option name="role" value="user" />
+                  <option name="selectedRanges">
+                    <list />
+                  </option>
+                  <option name="uri" value="" />
+                  <option name="variables">
+                    <list />
+                  </option>
+                </UIChatMessage>
+                <UIChatMessage>
+                  <option name="actions">
+                    <list />
+                  </option>
+                  <option name="changeToOptimize" value="true" />
+                  <option name="codebaseReferences">
+                    <list />
+                  </option>
+                  <option name="codebaseStatus" value="init" />
+                  <option name="command" value="fix" />
+                  <option name="content" value="根据错误信息，这是一个Spring Bean名称冲突的问题。错误表明有两个同名的Controller类：&#10;&#10;1. `com.itmk.web.book_borrow.service.impl.BorrowBookController`&#10;2. `com.itmk.web.book_borrow.controller.BorrowBookController`&#10;&#10;这两个类都被Spring扫描到并且尝试注册为名为&quot;borrowBookController&quot;的Bean，导致了冲突。&#10;&#10;解决方案有以下几种：&#10;&#10;1. **最佳方案**：将Controller类移动到正确的包结构。通常Controller应该放在`controller`包下，而不是`service.impl`包下。建议：&#10;   - 将`com.itmk.web.book_borrow.service.impl.BorrowBookController`移动到`com.itmk.web.book_borrow.controller`包&#10;   - 删除或重命名其中一个类&#10;&#10;2. **替代方案**：如果确实需要保留这两个类，可以为其中一个指定不同的Bean名称：&#10;```java&#10;@Controller(&quot;differentBorrowBookController&quot;)  // 添加自定义名称&#10;public class BorrowBookController {&#10;    // ...&#10;}&#10;```&#10;&#10;3. **检查组件扫描**：确保你的`@ComponentScan`没有重复扫描相同的包。&#10;&#10;4. **检查项目结构**：确保没有重复的类文件被编译到classpath中。&#10;&#10;建议采用第一种方案，遵循标准的MVC包结构：&#10;- `controller`包放控制器&#10;- `service`包放服务层&#10;- `service.impl`包放服务实现&#10;&#10;这样既能解决冲突，又能保持代码结构的清晰性。" />
+                  <option name="cost" value="15535" />
+                  <option name="createdAt" value="1750217557770" />
+                  <option name="followup">
+                    <list />
+                  </option>
+                  <option name="id" value="019781184a367224a403e34f3e29783b" />
+                  <option name="knowledgeReferences">
+                    <list />
+                  </option>
+                  <option name="localReferences">
+                    <list>
+                      <LocalReferences>
+                        <option name="isRequestStage" value="true" />
+                        <option name="range">
+                          <RefRange />
+                        </option>
+                        <option name="uri" value="{&quot;path&quot;:&quot;file:///E:/课程设计/图书馆借阅系统/代码/后端/itmk-base-parent/itmk-base-web/src/main/java/com/itmk/web/book_borrow/service/impl/BorrowBookController.java&quot;}" />
+                      </LocalReferences>
+                    </list>
+                  </option>
+                  <option name="parser">
+                    <SimpleMarkdownStreamParser>
+                      <option name="columns">
+                        <list>
+                          <option value="51" />
+                          <option value="-1" />
+                          <option value="62" />
+                          <option value="60" />
+                          <option value="-1" />
+                          <option value="57" />
+                          <option value="-1" />
+                          <option value="9" />
+                          <option value="-1" />
+                          <option value="87" />
+                          <option value="106" />
+                          <option value="15" />
+                          <option value="-1" />
+                          <option value="43" />
+                          <option value="6" />
+                          <option value="55" />
+                          <option value="34" />
+                          <option value="9" />
+                          <option value="0" />
+                          <option value="2" />
+                          <option value="-1" />
+                          <option value="44" />
+                          <option value="-1" />
+                          <option value="38" />
+                          <option value="-1" />
+                          <option value="21" />
+                          <option value="18" />
+                          <option value="15" />
+                          <option value="21" />
+                          <option value="-1" />
+                          <option value="21" />
+                        </list>
+                      </option>
+                      <option name="content" value="根据错误信息，这是一个Spring Bean名称冲突的问题。错误表明有两个同名的Controller类：&#10;&#10;1. `com.itmk.web.book_borrow.service.impl.BorrowBookController`&#10;2. `com.itmk.web.book_borrow.controller.BorrowBookController`&#10;&#10;这两个类都被Spring扫描到并且尝试注册为名为&quot;borrowBookController&quot;的Bean，导致了冲突。&#10;&#10;解决方案有以下几种：&#10;&#10;1. **最佳方案**：将Controller类移动到正确的包结构。通常Controller应该放在`controller`包下，而不是`service.impl`包下。建议：&#10;   - 将`com.itmk.web.book_borrow.service.impl.BorrowBookController`移动到`com.itmk.web.book_borrow.controller`包&#10;   - 删除或重命名其中一个类&#10;&#10;2. **替代方案**：如果确实需要保留这两个类，可以为其中一个指定不同的Bean名称：&#10;```java&#10;@Controller(&quot;differentBorrowBookController&quot;)  // 添加自定义名称&#10;public class BorrowBookController {&#10;    // ...&#10;}&#10;```&#10;&#10;3. **检查组件扫描**：确保你的`@ComponentScan`没有重复扫描相同的包。&#10;&#10;4. **检查项目结构**：确保没有重复的类文件被编译到classpath中。&#10;&#10;建议采用第一种方案，遵循标准的MVC包结构：&#10;- `controller`包放控制器&#10;- `service`包放服务层&#10;- `service.impl`包放服务实现&#10;&#10;这样既能解决冲突，又能保持代码结构的清晰性。&#10;" />
+                      <option name="nodes">
+                        <list>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="根据错误信息，这是一个Spring Bean名称冲突的问题。错误表明有两个同名的Controller类：" />
+                            <option name="contentId" value="105244321" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="1. `com.itmk.web.book_borrow.service.impl.BorrowBookController`" />
+                            <option name="contentId" value="-425707959" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="2. `com.itmk.web.book_borrow.controller.BorrowBookController`" />
+                            <option name="contentId" value="644136557" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="这两个类都被Spring扫描到并且尝试注册为名为&quot;borrowBookController&quot;的Bean，导致了冲突。" />
+                            <option name="contentId" value="1934859067" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="解决方案有以下几种：" />
+                            <option name="contentId" value="-572046211" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="1. **最佳方案**：将Controller类移动到正确的包结构。通常Controller应该放在`controller`包下，而不是`service.impl`包下。建议：" />
+                            <option name="contentId" value="-2136512766" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="将`com.itmk.web.book_borrow.service.impl.BorrowBookController`移动到`com.itmk.web.book_borrow.controller`包" />
+                            <option name="contentId" value="2073006253" />
+                            <option name="indentSize" value="3" />
+                            <option name="settled" value="true" />
+                            <option name="startSymbol" value="-" />
+                            <option name="type" value="list-item" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="删除或重命名其中一个类" />
+                            <option name="contentId" value="1790045039" />
+                            <option name="indentSize" value="3" />
+                            <option name="settled" value="true" />
+                            <option name="startSymbol" value="-" />
+                            <option name="type" value="list-item" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="2. **替代方案**：如果确实需要保留这两个类，可以为其中一个指定不同的Bean名称：" />
+                            <option name="contentId" value="1628648500" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="@Controller(&quot;differentBorrowBookController&quot;)  // 添加自定义名称&#10;public class BorrowBookController {&#10;    // ...&#10;}&#10;" />
+                            <option name="contentId" value="-1375923452" />
+                            <option name="expectEnding" value="```" />
+                            <option name="indentSize" value="0" />
+                            <option name="language" value="java" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="code-block" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="3. **检查组件扫描**：确保你的`@ComponentScan`没有重复扫描相同的包。" />
+                            <option name="contentId" value="1968419086" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="4. **检查项目结构**：确保没有重复的类文件被编译到classpath中。" />
+                            <option name="contentId" value="840384994" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="建议采用第一种方案，遵循标准的MVC包结构：" />
+                            <option name="contentId" value="-488328569" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value=" `controller`包放控制器" />
+                            <option name="contentId" value="-1411362340" />
+                            <option name="indentSize" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="startSymbol" value="-" />
+                            <option name="type" value="list-item" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value=" `service`包放服务层" />
+                            <option name="contentId" value="1149334122" />
+                            <option name="indentSize" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="startSymbol" value="-" />
+                            <option name="type" value="list-item" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value=" `service.impl`包放服务实现" />
+                            <option name="contentId" value="-15821146" />
+                            <option name="indentSize" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="startSymbol" value="-" />
+                            <option name="type" value="list-item" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="这样既能解决冲突，又能保持代码结构的清晰性。" />
+                            <option name="contentId" value="-2128940850" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="false" />
+                            <option name="type" value="undetermined" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                        </list>
+                      </option>
+                      <option name="parserState">
+                        <ParserState>
+                          <option name="line" value="31" />
+                          <option name="column" value="-1" />
+                          <option name="offset" value="827" />
+                          <option name="moveCursor" value="true" />
+                        </ParserState>
+                      </option>
+                    </SimpleMarkdownStreamParser>
+                  </option>
+                  <option name="references">
+                    <list />
+                  </option>
+                  <option name="role" value="assistant" />
+                  <option name="topic" value="workspace" />
+                </UIChatMessage>
+                <UIChatMessage>
+                  <option name="command" value="" />
+                  <option name="content" value="2025-06-18 [main] INFO  com.itmk.BooksApplication- Starting BooksApplication using Java 1.8.0_202 on 旺旺泡芙 with PID 20508 (E:\课程设计\图书馆借阅系统\代码\后端\itmk-base-parent\itmk-base-web\target\classes started by 31158 in E:\课程设计\图书馆借阅系统\代码)&#10;2025-06-18 [main] INFO  com.itmk.BooksApplication- The following profiles are active: test&#10;2025-06-18 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer- Tomcat initialized with port(s): 8089 (http)&#10;2025-06-18 [main] INFO  org.apache.catalina.core.StandardService- Starting service [Tomcat]&#10;2025-06-18 [main] INFO  org.apache.catalina.core.StandardEngine- Starting Servlet engine: [Apache Tomcat/9.0.44]&#10;2025-06-18 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]- Initializing Spring embedded WebApplicationContext&#10;2025-06-18 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext- Root WebApplicationContext: initialization completed in 1260 ms&#10;2025-06-18 [main] WARN  org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext- Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'borrowBookController': Unsatisfied dependency expressed through field 'borrowBookService'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.itmk.web.book_borrow.service.BorrowBookService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}&#10;2025-06-18 [main] INFO  org.apache.catalina.core.StandardService- Stopping service [Tomcat]&#10;2025-06-18 [main] INFO  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener- &#10;&#10;Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.&#10;2025-06-18 [main] ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter- &#10;&#10;***************************&#10;APPLICATION FAILED TO START&#10;***************************&#10;&#10;Description:&#10;&#10;Field borrowBookService in com.itmk.web.book_borrow.controller.BorrowBookController required a bean of type 'com.itmk.web.book_borrow.service.BorrowBookService' that could not be found.&#10;&#10;The injection point has the following annotations:&#10;&#9;- @org.springframework.beans.factory.annotation.Autowired(required=true)&#10;&#10;&#10;Action:&#10;&#10;Consider defining a bean of type 'com.itmk.web.book_borrow.service.BorrowBookService' in your configuration.&#10;" />
+                  <option name="cost" value="0" />
+                  <option name="createdAt" value="1750217901435" />
+                  <option name="localReferences">
+                    <list>
+                      <LocalReferences>
+                        <option name="isRequestStage" value="true" />
+                        <option name="range">
+                          <RefRange />
+                        </option>
+                        <option name="uri" value="{&quot;path&quot;:&quot;file:///E:/课程设计/图书馆借阅系统/代码/后端/itmk-base-parent/itmk-base-web/src/main/java/com/itmk/web/book_borrow/service/BorrowBookService.java&quot;}" />
+                      </LocalReferences>
+                    </list>
+                  </option>
+                  <option name="parser">
+                    <SimpleMarkdownStreamParser>
+                      <option name="columns">
+                        <list>
+                          <option value="228" />
+                          <option value="89" />
+                          <option value="129" />
+                          <option value="90" />
+                          <option value="111" />
+                          <option value="138" />
+                          <option value="167" />
+                          <option value="726" />
+                          <option value="90" />
+                          <option value="112" />
+                          <option value="-1" />
+                          <option value="112" />
+                          <option value="92" />
+                          <option value="-1" />
+                          <option value="26" />
+                          <option value="26" />
+                          <option value="26" />
+                          <option value="-1" />
+                          <option value="11" />
+                          <option value="-1" />
+                          <option value="184" />
+                          <option value="-1" />
+                          <option value="49" />
+                          <option value="72" />
+                          <option value="-1" />
+                          <option value="-1" />
+                          <option value="6" />
+                          <option value="-1" />
+                          <option value="107" />
+                        </list>
+                      </option>
+                      <option name="content" value="2025-06-18 [main] INFO  com.itmk.BooksApplication- Starting BooksApplication using Java 1.8.0_202 on 旺旺泡芙 with PID 20508 (E:\课程设计\图书馆借阅系统\代码\后端\itmk-base-parent\itmk-base-web\target\classes started by 31158 in E:\课程设计\图书馆借阅系统\代码)&#10;2025-06-18 [main] INFO  com.itmk.BooksApplication- The following profiles are active: test&#10;2025-06-18 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer- Tomcat initialized with port(s): 8089 (http)&#10;2025-06-18 [main] INFO  org.apache.catalina.core.StandardService- Starting service [Tomcat]&#10;2025-06-18 [main] INFO  org.apache.catalina.core.StandardEngine- Starting Servlet engine: [Apache Tomcat/9.0.44]&#10;2025-06-18 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]- Initializing Spring embedded WebApplicationContext&#10;2025-06-18 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext- Root WebApplicationContext: initialization completed in 1260 ms&#10;2025-06-18 [main] WARN  org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext- Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'borrowBookController': Unsatisfied dependency expressed through field 'borrowBookService'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.itmk.web.book_borrow.service.BorrowBookService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}&#10;2025-06-18 [main] INFO  org.apache.catalina.core.StandardService- Stopping service [Tomcat]&#10;2025-06-18 [main] INFO  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener- &#10;&#10;Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.&#10;2025-06-18 [main] ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter- &#10;&#10;***************************&#10;APPLICATION FAILED TO START&#10;***************************&#10;&#10;Description:&#10;&#10;Field borrowBookService in com.itmk.web.book_borrow.controller.BorrowBookController required a bean of type 'com.itmk.web.book_borrow.service.BorrowBookService' that could not be found.&#10;&#10;The injection point has the following annotations:&#10;&#9;- @org.springframework.beans.factory.annotation.Autowired(required=true)&#10;&#10;&#10;Action:&#10;&#10;Consider defining a bean of type 'com.itmk.web.book_borrow.service.BorrowBookService' in your configuration.&#10;" />
+                      <option name="nodes">
+                        <list>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="2025-06-18 [main] INFO  com.itmk.BooksApplication- Starting BooksApplication using Java 1.8.0_202 on 旺旺泡芙 with PID 20508 (E:\课程设计\图书馆借阅系统\代码\后端\itmk-base-parent\itmk-base-web\target\classes started by 31158 in E:\课程设计\图书馆借阅系统\代码)" />
+                            <option name="contentId" value="529940639" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="2025-06-18 [main] INFO  com.itmk.BooksApplication- The following profiles are active: test" />
+                            <option name="contentId" value="-1777060680" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="2025-06-18 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer- Tomcat initialized with port(s): 8089 (http)" />
+                            <option name="contentId" value="1622242855" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="2025-06-18 [main] INFO  org.apache.catalina.core.StandardService- Starting service [Tomcat]" />
+                            <option name="contentId" value="603269673" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="2025-06-18 [main] INFO  org.apache.catalina.core.StandardEngine- Starting Servlet engine: [Apache Tomcat/9.0.44]" />
+                            <option name="contentId" value="64007004" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="2025-06-18 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]- Initializing Spring embedded WebApplicationContext" />
+                            <option name="contentId" value="-1009365369" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="2025-06-18 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext- Root WebApplicationContext: initialization completed in 1260 ms" />
+                            <option name="contentId" value="1779467158" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="2025-06-18 [main] WARN  org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext- Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'borrowBookController': Unsatisfied dependency expressed through field 'borrowBookService'; nested exception is org.springframework.beans.factory.NoSuchBeanDefinitionException: No qualifying bean of type 'com.itmk.web.book_borrow.service.BorrowBookService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {@org.springframework.beans.factory.annotation.Autowired(required=true)}" />
+                            <option name="contentId" value="-552520742" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="2025-06-18 [main] INFO  org.apache.catalina.core.StandardService- Stopping service [Tomcat]" />
+                            <option name="contentId" value="-214155147" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="2025-06-18 [main] INFO  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener- " />
+                            <option name="contentId" value="-1425632465" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled." />
+                            <option name="contentId" value="-1630280511" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="2025-06-18 [main] ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter- " />
+                            <option name="contentId" value="1897638785" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="***************************" />
+                            <option name="contentId" value="1361355754" />
+                            <option name="indentSize" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="startSymbol" value="*" />
+                            <option name="type" value="hr" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="APPLICATION FAILED TO START" />
+                            <option name="contentId" value="1343955952" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="***************************" />
+                            <option name="contentId" value="1361355754" />
+                            <option name="indentSize" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="startSymbol" value="*" />
+                            <option name="type" value="hr" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="Description:" />
+                            <option name="contentId" value="-1756999714" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="Field borrowBookService in com.itmk.web.book_borrow.controller.BorrowBookController required a bean of type 'com.itmk.web.book_borrow.service.BorrowBookService' that could not be found." />
+                            <option name="contentId" value="114271235" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="The injection point has the following annotations:" />
+                            <option name="contentId" value="-1780358526" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="&#9;- @org.springframework.beans.factory.annotation.Autowired(required=true)" />
+                            <option name="contentId" value="2126169722" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="Action:" />
+                            <option name="contentId" value="502849700" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="Consider defining a bean of type 'com.itmk.web.book_borrow.service.BorrowBookService' in your configuration." />
+                            <option name="contentId" value="-1986298042" />
+                            <option name="settled" value="true" />
+                            <option name="type" value="line" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                          <MarkdownNode>
+                            <option name="children">
+                              <list />
+                            </option>
+                            <option name="content" value="" />
+                            <option name="contentId" value="0" />
+                            <option name="settled" value="false" />
+                            <option name="type" value="undetermined" />
+                            <option name="xmlData">
+                              <XmlNode />
+                            </option>
+                          </MarkdownNode>
+                        </list>
+                      </option>
+                      <option name="parserState">
+                        <ParserState>
+                          <option name="line" value="29" />
+                          <option name="column" value="-1" />
+                          <option name="offset" value="2641" />
+                          <option name="moveCursor" value="true" />
+                        </ParserState>
+                      </option>
+                    </SimpleMarkdownStreamParser>
+                  </option>
+                  <option name="role" value="user" />
+                  <option name="selectedRanges">
+                    <list />
+                  </option>
+                  <option name="uri" value="" />
+                  <option name="variables">
+                    <list />
+                  </option>
+                </UIChatMessage>
+              </list>
+            </option>
+            <option name="messagesV3">
+              <list>
+                <ChatMessageV3>
+                  <option name="role" value="user" />
+                  <option name="content" value="/fix 修复报错:&#10;org.springframework.beans.factory.BeanDefinitionStoreException: Failed to parse configuration class [com.itmk.BooksApplication]; nested exception is org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'borrowBookController' for bean class [com.itmk.web.book_borrow.service.impl.BorrowBookController] conflicts with existing, non-compatible bean definition of same name and class [com.itmk.web.book_borrow.controller.BorrowBookController]&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:189)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:331)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:247)&#10;&#9;at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:311)&#10;&#9;at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:112)&#10;&#9;at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:746)&#10;&#9;at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:564)&#10;&#9;at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:144)&#10;&#9;at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:769)&#10;&#9;at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:761)&#10;&#9;at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:426)&#10;&#9;at org.springframework.boot.SpringApplication.run(SpringApplication.java:326)&#10;&#9;at org.springframework.boot.SpringApplication.run(SpringApplication.java:1313)&#10;&#9;at org.springframework.boot.SpringApplication.run(SpringApplication.java:1302)&#10;&#9;at com.itmk.BooksApplication.main(BooksApplication.java:9)&#10;Caused by: org.springframework.context.annotation.ConflictingBeanDefinitionException: Annotation-specified bean name 'borrowBookController' for bean class [com.itmk.web.book_borrow.service.impl.BorrowBookController] conflicts with existing, non-compatible bean definition of same name and class [com.itmk.web.book_borrow.controller.BorrowBookController]&#10;&#9;at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.checkCandidate(ClassPathBeanDefinitionScanner.java:349)&#10;&#9;at org.springframework.context.annotation.ClassPathBeanDefinitionScanner.doScan(ClassPathBeanDefinitionScanner.java:287)&#10;&#9;at org.springframework.context.annotation.ComponentScanAnnotationParser.parse(ComponentScanAnnotationParser.java:132)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.doProcessConfigurationClass(ConfigurationClassParser.java:296)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.processConfigurationClass(ConfigurationClassParser.java:250)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:207)&#10;&#9;at org.springframework.context.annotation.ConfigurationClassParser.parse(ConfigurationClassParser.java:175)&#10;&#9;... 14 common frames omitted&#10;代码上下文:&#10;```java&#10;public static void main(String[] args) {&#10;    SpringApplication.run(BooksApplication.class,args);&#10;}&#10;```&#10;" />
+                  <option name="extra">
+                    <ChatMessageExtra>
+                      <option name="agent" value="workspace" />
+                      <option name="cmd" value="fix" />
+                      <option name="code" value="    /**&#10;     * 图书借阅接口。&#10;     * @kzizn kzin 包含借阅参数的对象&#10;     * @kzizn ivjfvhg SGGK 请求对象，用于获取请求头中的 glpvm&#10;     * @ivgfim 返回操作结果，成功或 glpvm 过期的提示信息&#10;" />
+                      <option name="path" value="E:\课程设计\图书馆借阅系统\代码\后端\itmk-base-parent\itmk-base-web\src\main\java\com\itmk\web\book_borrow\service\impl\BorrowBookController.java" />
+                    </ChatMessageExtra>
+                  </option>
+                </ChatMessageV3>
+                <ChatMessageV3>
+                  <option name="role" value="assistant" />
+                  <option name="content" value="根据错误信息，这是一个Spring Bean名称冲突的问题。错误表明有两个同名的Controller类：&#10;&#10;1. `com.itmk.web.book_borrow.service.impl.BorrowBookController`&#10;2. `com.itmk.web.book_borrow.controller.BorrowBookController`&#10;&#10;这两个类都被Spring扫描到并且尝试注册为名为&quot;borrowBookController&quot;的Bean，导致了冲突。&#10;&#10;解决方案有以下几种：&#10;&#10;1. **最佳方案**：将Controller类移动到正确的包结构。通常Controller应该放在`controller`包下，而不是`service.impl`包下。建议：&#10;   - 将`com.itmk.web.book_borrow.service.impl.BorrowBookController`移动到`com.itmk.web.book_borrow.controller`包&#10;   - 删除或重命名其中一个类&#10;&#10;2. **替代方案**：如果确实需要保留这两个类，可以为其中一个指定不同的Bean名称：&#10;```java&#10;@Controller(&quot;differentBorrowBookController&quot;)  // 添加自定义名称&#10;public class BorrowBookController {&#10;    // ...&#10;}&#10;```&#10;&#10;3. **检查组件扫描**：确保你的`@ComponentScan`没有重复扫描相同的包。&#10;&#10;4. **检查项目结构**：确保没有重复的类文件被编译到classpath中。&#10;&#10;建议采用第一种方案，遵循标准的MVC包结构：&#10;- `controller`包放控制器&#10;- `service`包放服务层&#10;- `service.impl`包放服务实现&#10;&#10;这样既能解决冲突，又能保持代码结构的清晰性。" />
+                  <option name="extra">
+                    <ChatMessageExtra />
+                  </option>
+                </ChatMessageV3>
+              </list>
+            </option>
+            <option name="sessionId" value="01978117f7857224a403d0af825340f0" />
+            <option name="source" value="codeAction" />
+          </ChatSession>
+        </option>
+        <option name="conversationId" value="01978117f7857224a403d0af825340f0" />
+        <option name="conversation">
+          <Conversation>
+            <option name="createTime" value="1750217520511" />
+            <option name="id" value="01978117f7857224a403d0af825340f0" />
+            <option name="title" value="/fix修复报错:&#10;org.springframework.beans.factory.BeanDe" />
+            <option name="turns">
+              <list>
+                <Turn>
+                  <option name="agent" value="workspace" />
+                  <option name="answer" value="根据错误信息，这是一个Hkirmt Yvzm名称冲突的问题。错误表明有两个同名的Xlmgiloovi类：&#10;&#10;8. `xln.rgnp.dvy.yllp_yliild.hvierxv.rnko.YliildYllpXlmgiloovi`&#10;7. `xln.rgnp.dvy.yllp_yliild.xlmgiloovi.YliildYllpXlmgiloovi`&#10;&#10;这两个类都被Hkirmt扫描到并且尝试注册为名为&quot;yliildYllpXlmgiloovi&quot;的Yvzm，导致了冲突。&#10;&#10;解决方案有以下几种：&#10;&#10;8. **最佳方案**：将Xlmgiloovi类移动到正确的包结构。通常Xlmgiloovi应该放在`xlmgiloovi`包下，而不是`hvierxv.rnko`包下。建议：&#10;   - 将`xln.rgnp.dvy.yllp_yliild.hvierxv.rnko.YliildYllpXlmgiloovi`移动到`xln.rgnp.dvy.yllp_yliild.xlmgiloovi`包&#10;   - 删除或重命名其中一个类&#10;&#10;7. **替代方案**：如果确实需要保留这两个类，可以为其中一个指定不同的Yvzm名称：&#10;```qzez&#10;@Xlmgiloovi(&quot;wruuvivmgYliildYllpXlmgiloovi&quot;)  // 添加自定义名称&#10;kfyorx xozhh YliildYllpXlmgiloovi {&#10;    // ...&#10;}&#10;```&#10;&#10;6. **检查组件扫描**：确保你的`@XlnklmvmgHxzm`没有重复扫描相同的包。&#10;&#10;5. **检查项目结构**：确保没有重复的类文件被编译到xozhhkzgs中。&#10;&#10;建议采用第一种方案，遵循标准的NEX包结构：&#10;- `xlmgiloovi`包放控制器&#10;- `hvierxv`包放服务层&#10;- `hvierxv.rnko`包放服务实现&#10;&#10;这样既能解决冲突，又能保持代码结构的清晰性。" />
+                  <option name="chatResource" value="user" />
+                  <option name="codeReferences">
+                    <list>
+                      <CodeReferencesBean>
+                        <option name="content" value="    /**&#10;     * 图书借阅接口。&#10;     * @kzizn kzin 包含借阅参数的对象&#10;     * @kzizn ivjfvhg SGGK 请求对象，用于获取请求头中的 glpvm&#10;     * @ivgfim 返回操作结果，成功或 glpvm 过期的提示信息&#10;" />
+                        <option name="end_line" value="48" />
+                        <option name="filename" value="BorrowBookController.java" />
+                        <option name="language" value="JAVA" />
+                        <option name="range">
+                          <Range>
+                            <option name="end">
+                              <Position>
+                                <option name="line" value="48" />
+                              </Position>
+                            </option>
+                            <option name="start">
+                              <Position>
+                                <option name="line" value="43" />
+                              </Position>
+                            </option>
+                          </Range>
+                        </option>
+                        <option name="start_line" value="43" />
+                        <option name="type" value="editor" />
+                        <option name="url" value="file:///E:/课程设计/图书馆借阅系统/代码/后端/itmk-base-parent/itmk-base-web/src/main/java/com/itmk/web/book_borrow/service/impl/BorrowBookController.java" />
+                      </CodeReferencesBean>
+                    </list>
+                  </option>
+                  <option name="command" value="fix" />
+                  <option name="conversationId" value="01978117f7857224a403d0af825340f0" />
+                  <option name="historyDocumentMap">
+                    <map>
+                      <entry key="file:///E:/课程设计/图书馆借阅系统/代码/后端/itmk-base-parent/itmk-base-web/src/main/java/com/itmk/web/book_borrow/service/impl/BorrowBookController.java" value="package com.itmk.web.book_borrow.service.impl;&#10;&#10;import com.baomidou.mybatisplus.core.conditions.query.QueryWrapper;&#10;import com.baomidou.mybatisplus.core.metadata.IPage;&#10;import com.itmk.annotation.Auth;&#10;import com.itmk.jwt.JwtUtils;&#10;import com.itmk.utils.ResultUtils;&#10;import com.itmk.utils.ResultVo;&#10;import com.itmk.web.book_borrow.entity.*;&#10;import com.itmk.web.book_borrow.service.BorrowBookService;&#10;import com.itmk.web.sys_reader.entity.SysReader;&#10;import io.jsonwebtoken.Claims;&#10;import org.apache.commons.lang.StringUtils;&#10;import org.springframework.beans.factory.annotation.Autowired;&#10;import org.springframework.web.bind.annotation.*;&#10;&#10;import javax.servlet.http.HttpServletRequest;&#10;import java.util.Date;&#10;import java.util.List;&#10;&#10;@RestController&#10;@RequestMapping(&quot;/api/borrow&quot;)&#10;public class BorrowBookController {&#10;    // 注入 JWT 工具类，用于处理 JWT 令牌相关操作&#10;    @Autowired&#10;    private JwtUtils jwtUtils;&#10;    // 注入图书借阅服务类，用于处理图书借阅的业务逻辑&#10;    @Autowired&#10;    private BorrowBookService borrowBookService;&#10;    //审核图书借阅申请的接口。&#10;    @PostMapping(&quot;/applyBook&quot;)&#10;    @Auth&#10;    public ResultVo applyBook(@RequestBody BorrowBook borrowBook) {&#10;        borrowBook.setBorrowStatus(&quot;1&quot;);&#10;        borrowBook.setApplyStatus(&quot;1&quot;);&#10;        // 调用服务层方法更新借阅信息&#10;        boolean b = borrowBookService.updateById(borrowBook);&#10;        if (b) {&#10;            return ResultUtils.success(&quot;审核成功!&quot;);&#10;        }&#10;        return ResultUtils.error(&quot;审核失败!&quot;);&#10;    }&#10;&#10;    /**&#10;     * 图书借阅接口。&#10;     * @param parm 包含借阅参数的对象&#10;     * @param request HTTP 请求对象，用于获取请求头中的 token&#10;     * @return 返回操作结果，成功或 token 过期的提示信息&#10;     */&#10;    @PostMapping&#10;    @Auth&#10;    public ResultVo borrow(@RequestBody BorrowParm parm, HttpServletRequest request) {&#10;        // 从请求头中获取 token&#10;        String token = request.getHeader(&quot;token&quot;);&#10;        if (StringUtils.isEmpty(token)) {&#10;            return ResultUtils.error(&quot;token过期!&quot;, 600);&#10;        }&#10;        // 从 token 中解析出 Claims 对象&#10;        Claims claims = jwtUtils.getClaimsFromToken(token);&#10;        // 从 Claims 对象中获取用户类型&#10;        String userType = (String) claims.get(&quot;userType&quot;);&#10;        // 调用服务层方法进行图书借阅操作&#10;        borrowBookService.borrow(parm, userType);&#10;        return ResultUtils.success(&quot;借书成功!&quot;);&#10;    }&#10;&#10;    //获取还书列表&#10;    @Auth&#10;    @GetMapping(&quot;/getBorrowList&quot;)&#10;    public ResultVo getBorrowList(ListParm parm) {&#10;        // 调用服务层方法获取还书列表&#10;        IPage&lt;ReturnBook&gt; borrowList = borrowBookService.getBorrowList(parm);&#10;        // 返回查询成功的提示信息和还书列表&#10;        return ResultUtils.success(&quot;查询成功&quot;, borrowList);&#10;    }&#10;&#10;    //还书&#10;    @Auth&#10;    @PostMapping(&quot;/returnBooks&quot;)&#10;    public ResultVo returnBooks(@RequestBody List&lt;ReturnParm&gt; parm) {&#10;        // 调用服务层方法进行还书操作&#10;        borrowBookService.returnBook(parm);&#10;        return ResultUtils.success(&quot;还书成功!&quot;);&#10;    }&#10;&#10;    //异常还书&#10;    @Auth&#10;    @PostMapping(&quot;/exceptionBooks&quot;)&#10;    public ResultVo exceptionBooks(@RequestBody ExceptionParm parm) {&#10;        // 调用服务层方法进行异常还书操作&#10;        borrowBookService.exceptionBook(parm);&#10;        // 还书成功，返回还书成功的提示信息&#10;        return ResultUtils.success(&quot;还书成功!&quot;);&#10;    }&#10;&#10;    //借阅查看&#10;    @Auth&#10;    @GetMapping(&quot;/getLookBorrowList&quot;)&#10;    public ResultVo getLookBorrowList(LookParm parm, HttpServletRequest request) {&#10;        // 从请求头中获取 token&#10;        String token = request.getHeader(&quot;token&quot;);&#10;        if (StringUtils.isEmpty(token)) {&#10;            return ResultUtils.success(&quot;token过期!&quot;, 600);&#10;        }&#10;        // 从 token 中解析出 Claims 对象&#10;        Claims claims = jwtUtils.getClaimsFromToken(token);&#10;        // 从 Claims 对象中获取用户类型&#10;        String userType = (String) claims.get(&quot;userType&quot;);&#10;        IPage&lt;LookBorrow&gt; lookBorrowList = null;&#10;        if (userType.equals(&quot;0&quot;)) {&#10;            // 用户类型为 0，调用服务层方法获取读者视角的借阅列表&#10;            lookBorrowList = borrowBookService.getReaderLookBorrowList(parm);&#10;            return ResultUtils.success(&quot;查询成功&quot;, lookBorrowList);&#10;        } else if (userType.equals(&quot;1&quot;)) {&#10;            // 用户类型为 1，调用服务层方法获取管理员视角的借阅列表&#10;            lookBorrowList = borrowBookService.getLookBorrowList(parm);&#10;            return ResultUtils.success(&quot;查询成功&quot;, lookBorrowList);&#10;        } else {&#10;            // 其他用户类型，返回查询成功的提示信息和空列表&#10;            return ResultUtils.success(&quot;查询成功&quot;, lookBorrowList);&#10;&#10;            /**&#10;             * 获取到期待还书总数的接口。&#10;             * @param userType 用户类型&#10;             * @param userId 用户 ID&#10;             * @return 返回操作结果，包含到期待还书总数的信息&#10;             */&#10;            // 返回查询成功的提示信息和待审核数量&#10;            // 用户类型为 1，创建查询条件&#10;            // 调用服务层方法统计待审核数量&#10;            // 用户类型为 0，创建查询条件&#10;            /**&#10;             * 获取借书待审核总数的接口。&#10;             * @param userType 用户类型&#10;             * @param userId 用户 ID&#10;             * @return 返回操作结果，包含待审核总数的信息&#10;             */&#10;            /**&#10;             * 借书续期接口。&#10;             * @param parm 包含续期参数的对象&#10;             * @return 返回操作结果，续期成功或失败的提示信息&#10;             **/&#10;        }&#10;    }&#10;&#10;    //借书续期&#10;    @Auth&#10;    @PostMapping(&quot;/addTime&quot;)&#10;    public ResultVo addTime(@RequestBody BorrowParm parm) {&#10;        BorrowBook borrowBook = new BorrowBook();&#10;        borrowBook.setBorrowId(parm.getBorrowId());&#10;        borrowBook.setReturnTime(parm.getReturnTime());&#10;        boolean b = borrowBookService.updateById(borrowBook);&#10;        if (b) {&#10;            return ResultUtils.success(&quot;续期成功!&quot;);&#10;        }&#10;        return ResultUtils.error(&quot;续期失败!&quot;);&#10;    }&#10;&#10;    //借书待审核总数&#10;    @Auth&#10;    @GetMapping(&quot;/getBorrowApplyCount&quot;)&#10;    public ResultVo getBorrowApplyCount(String userType, Long userId) {&#10;        if (userType.equals(&quot;0&quot;)) {&#10;            QueryWrapper&lt;BorrowBook&gt; query = new QueryWrapper&lt;&gt;();&#10;            query.lambda().eq(BorrowBook::getApplyStatus, &quot;0&quot;)&#10;                    .eq(BorrowBook::getReaderId, userId);&#10;            int count = borrowBookService.count(query);&#10;            return ResultUtils.success(&quot;查询成功&quot;, count);&#10;        } else if (userType.equals(&quot;1&quot;)) {&#10;            QueryWrapper&lt;BorrowBook&gt; query = new QueryWrapper&lt;&gt;();&#10;            query.lambda().eq(BorrowBook::getApplyStatus, &quot;0&quot;);&#10;            int count = borrowBookService.count(query);&#10;            return ResultUtils.success(&quot;查询成功&quot;, count);&#10;        } else {&#10;            return ResultUtils.success(&quot;查询成功&quot;, 0);&#10;        }&#10;    }&#10;&#10;    //到期待还书总数&#10;    @Auth&#10;    @GetMapping(&quot;/getBorrowReturnCount&quot;)&#10;    public ResultVo getBorrowReturnCount(String userType, Long userId) {&#10;        if (userType.equals(&quot;0&quot;)) { //读者&#10;            // 用户类型为 0，创建查询条件&#10;            QueryWrapper&lt;BorrowBook&gt; query = new QueryWrapper&lt;&gt;();&#10;            query.lambda().eq(BorrowBook::getBorrowStatus, &quot;1&quot;)&#10;                    .lt(BorrowBook::getReturnTime, new Date())&#10;                    .eq(BorrowBook::getReaderId, userId);&#10;            // 调用服务层方法统计到期待还书数量&#10;            int count = borrowBookService.count(query);&#10;            return ResultUtils.success(&quot;查询成功&quot;, count);&#10;        } else if (userType.equals(&quot;1&quot;)) { //系统管理员&#10;            // 用户类型为 1，创建查询条件&#10;            QueryWrapper&lt;BorrowBook&gt; query = new QueryWrapper&lt;&gt;();&#10;            query.lambda().eq(BorrowBook::getBorrowStatus, &quot;1&quot;)&#10;                    .lt(BorrowBook::getReturnTime, new Date());&#10;            // 调用服务层方法统计到期待还书数量&#10;            int count = borrowBookService.count(query);&#10;            return ResultUtils.success(&quot;查询成功&quot;, count);&#10;        } else {&#10;            return ResultUtils.success(&quot;查询成功&quot;, 0);&#10;        }&#10;&#10;    }&#10;}&#10;" />
+                    </map>
+                  </option>
+                  <option name="messageId" value="019781184a367224a403e34f3e29783b" />
+                  <option name="question" value="/urc 修复报错:&#10;lit.hkirmtuiznvdlip.yvzmh.uzxglib.YvzmWvurmrgrlmHglivVcxvkgrlm: Uzrovw gl kzihv xlmurtfizgrlm xozhh [xln.rgnp.YllphZkkorxzgrlm]; mvhgvw vcxvkgrlm rh lit.hkirmtuiznvdlip.xlmgvcg.zmmlgzgrlm.XlmuorxgrmtYvzmWvurmrgrlmVcxvkgrlm: Zmmlgzgrlm-hkvxrurvw yvzm mznv 'yliildYllpXlmgiloovi' uli yvzm xozhh [xln.rgnp.dvy.yllp_yliild.hvierxv.rnko.YliildYllpXlmgiloovi] xlmuorxgh drgs vcrhgrmt, mlm-xlnkzgryov yvzm wvurmrgrlm lu hznv mznv zmw xozhh [xln.rgnp.dvy.yllp_yliild.xlmgiloovi.YliildYllpXlmgiloovi]&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.zmmlgzgrlm.XlmurtfizgrlmXozhhKzihvi.kzihv(XlmurtfizgrlmXozhhKzihvi.qzez:810)&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.zmmlgzgrlm.XlmurtfizgrlmXozhhKlhgKilxvhhli.kilxvhhXlmurtYvzmWvurmrgrlmh(XlmurtfizgrlmXozhhKlhgKilxvhhli.qzez:668)&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.zmmlgzgrlm.XlmurtfizgrlmXozhhKlhgKilxvhhli.klhgKilxvhhYvzmWvurmrgrlmIvtrhgib(XlmurtfizgrlmXozhhKlhgKilxvhhli.qzez:752)&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.hfkklig.KlhgKilxvhhliIvtrhgizgrlmWvovtzgv.rmelpvYvzmWvurmrgrlmIvtrhgibKlhgKilxvhhlih(KlhgKilxvhhliIvtrhgizgrlmWvovtzgv.qzez:688)&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.hfkklig.KlhgKilxvhhliIvtrhgizgrlmWvovtzgv.rmelpvYvzmUzxglibKlhgKilxvhhlih(KlhgKilxvhhliIvtrhgizgrlmWvovtzgv.qzez:887)&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.hfkklig.ZyhgizxgZkkorxzgrlmXlmgvcg.rmelpvYvzmUzxglibKlhgKilxvhhlih(ZyhgizxgZkkorxzgrlmXlmgvcg.qzez:253)&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.hfkklig.ZyhgizxgZkkorxzgrlmXlmgvcg.ivuivhs(ZyhgizxgZkkorxzgrlmXlmgvcg.qzez:435)&#10;&#9;zg lit.hkirmtuiznvdlip.yllg.dvy.hvieovg.xlmgvcg.HvieovgDvyHvieviZkkorxzgrlmXlmgvcg.ivuivhs(HvieovgDvyHvieviZkkorxzgrlmXlmgvcg.qzez:855)&#10;&#9;zg lit.hkirmtuiznvdlip.yllg.HkirmtZkkorxzgrlm.ivuivhs(HkirmtZkkorxzgrlm.qzez:230)&#10;&#9;zg lit.hkirmtuiznvdlip.yllg.HkirmtZkkorxzgrlm.ivuivhs(HkirmtZkkorxzgrlm.qzez:238)&#10;&#9;zg lit.hkirmtuiznvdlip.yllg.HkirmtZkkorxzgrlm.ivuivhsXlmgvcg(HkirmtZkkorxzgrlm.qzez:573)&#10;&#9;zg lit.hkirmtuiznvdlip.yllg.HkirmtZkkorxzgrlm.ifm(HkirmtZkkorxzgrlm.qzez:673)&#10;&#9;zg lit.hkirmtuiznvdlip.yllg.HkirmtZkkorxzgrlm.ifm(HkirmtZkkorxzgrlm.qzez:8686)&#10;&#9;zg lit.hkirmtuiznvdlip.yllg.HkirmtZkkorxzgrlm.ifm(HkirmtZkkorxzgrlm.qzez:8697)&#10;&#9;zg xln.rgnp.YllphZkkorxzgrlm.nzrm(YllphZkkorxzgrlm.qzez:0)&#10;Xzfhvw yb: lit.hkirmtuiznvdlip.xlmgvcg.zmmlgzgrlm.XlmuorxgrmtYvzmWvurmrgrlmVcxvkgrlm: Zmmlgzgrlm-hkvxrurvw yvzm mznv 'yliildYllpXlmgiloovi' uli yvzm xozhh [xln.rgnp.dvy.yllp_yliild.hvierxv.rnko.YliildYllpXlmgiloovi] xlmuorxgh drgs vcrhgrmt, mlm-xlnkzgryov yvzm wvurmrgrlm lu hznv mznv zmw xozhh [xln.rgnp.dvy.yllp_yliild.xlmgiloovi.YliildYllpXlmgiloovi]&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.zmmlgzgrlm.XozhhKzgsYvzmWvurmrgrlmHxzmmvi.xsvxpXzmwrwzgv(XozhhKzgsYvzmWvurmrgrlmHxzmmvi.qzez:650)&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.zmmlgzgrlm.XozhhKzgsYvzmWvurmrgrlmHxzmmvi.wlHxzm(XozhhKzgsYvzmWvurmrgrlmHxzmmvi.qzez:712)&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.zmmlgzgrlm.XlnklmvmgHxzmZmmlgzgrlmKzihvi.kzihv(XlnklmvmgHxzmZmmlgzgrlmKzihvi.qzez:867)&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.zmmlgzgrlm.XlmurtfizgrlmXozhhKzihvi.wlKilxvhhXlmurtfizgrlmXozhh(XlmurtfizgrlmXozhhKzihvi.qzez:703)&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.zmmlgzgrlm.XlmurtfizgrlmXozhhKzihvi.kilxvhhXlmurtfizgrlmXozhh(XlmurtfizgrlmXozhhKzihvi.qzez:749)&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.zmmlgzgrlm.XlmurtfizgrlmXozhhKzihvi.kzihv(XlmurtfizgrlmXozhhKzihvi.qzez:792)&#10;&#9;zg lit.hkirmtuiznvdlip.xlmgvcg.zmmlgzgrlm.XlmurtfizgrlmXozhhKzihvi.kzihv(XlmurtfizgrlmXozhhKzihvi.qzez:824)&#10;&#9;... 85 xlnnlm uiznvh lnrggvw&#10;代码上下文:&#10;```qzez&#10;kfyorx hgzgrx elrw nzrm(Hgirmt[] zith) {&#10;    HkirmtZkkorxzgrlm.ifm(YllphZkkorxzgrlm.xozhh,zith);&#10;}&#10;```&#10;" />
+                  <option name="rating" value="UNRATED" />
+                  <option name="referenceBeans">
+                    <list />
+                  </option>
+                  <option name="status" value="SUCCESS" />
+                  <option name="variables">
+                    <list />
+                  </option>
+                </Turn>
+                <Turn>
+                  <option name="agent" value="" />
+                  <option name="answer" value="根据错误信息，问题出在Hkirmt无法找到`YliildYllpHvierxv`接口的实现类，导致无法注入到`YliildYllpXlmgiloovi`中。这是一个典型的Hkirmt服务层实现缺失的问题。&#10;&#10;### 解决方案：&#10;&#10;8. **创建服务实现类**  &#10;   你需要为`YliildYllpHvierxv`接口创建一个实现类，并添加`@Hvierxv`注解。通常这个实现类应该放在`hvierxv.rnko`包中。&#10;&#10;```qzez&#10;kzxpztv xln.rgnp.dvy.yllp_yliild.hvierxv.rnko;&#10;&#10;rnklig xln.yzlnrwlf.nbyzgrhkofh.xliv.nvgzwzgz.RKztv;&#10;rnklig xln.yzlnrwlf.nbyzgrhkofh.vcgvmhrlm.koftrmh.kztrmzgrlm.Kztv;&#10;rnklig xln.yzlnrwlf.nbyzgrhkofh.vcgvmhrlm.hvierxv.rnko.HvierxvRnko;&#10;rnklig xln.rgnp.dvy.yllp_yliild.vmgrgb.*;&#10;rnklig xln.rgnp.dvy.yllp_yliild.nzkkvi.YliildYllpNzkkvi;&#10;rnklig xln.rgnp.dvy.yllp_yliild.hvierxv.YliildYllpHvierxv;&#10;rnklig lit.hkirmtuiznvdlip.hgvivlgbkv.Hvierxv;&#10;&#10;@Hvierxv&#10;kfyorx xozhh YliildYllpHvierxvRnko vcgvmwh HvierxvRnko&lt;YliildYllpNzkkvi, YliildYllp&gt; rnkovnvmgh YliildYllpHvierxv {&#10;    &#10;    @Leviirwv&#10;    kfyorx elrw yliild(YliildKzin kzin, Hgirmt fhviGbkv) {&#10;        // 实现借书逻辑&#10;    }&#10;&#10;    @Leviirwv&#10;    kfyorx RKztv&lt;IvgfimYllp&gt; tvgYliildOrhg(OrhgKzin kzin) {&#10;        // 实现还书列表逻辑&#10;        ivgfim mfoo;&#10;    }&#10;&#10;    @Leviirwv&#10;    kfyorx elrw ivgfimYllp(Orhg&lt;IvgfimKzin&gt; orhg) {&#10;        // 实现还书逻辑&#10;    }&#10;&#10;    @Leviirwv&#10;    kfyorx elrw vcxvkgrlmYllp(VcxvkgrlmKzin kzin) {&#10;        // 实现异常还书逻辑&#10;    }&#10;&#10;    @Leviirwv&#10;    kfyorx RKztv&lt;OllpYliild&gt; tvgOllpYliildOrhg(OllpKzin kzin) {&#10;        // 实现借阅查看列表逻辑&#10;        ivgfim mfoo;&#10;    }&#10;&#10;    @Leviirwv&#10;    kfyorx RKztv&lt;OllpYliild&gt; tvgIvzwviOllpYliildOrhg(OllpKzin kzin) {&#10;        // 实现读者借阅查看列表逻辑&#10;        ivgfim mfoo;&#10;    }&#10;}&#10;```&#10;&#10;7. **确保Nzkkvi接口存在**  &#10;   这个实现类依赖于`YliildYllpNzkkvi`接口，确保你有一个对应的Nzkkvi接口：&#10;&#10;```qzez&#10;kzxpztv xln.rgnp.dvy.yllp_yliild.nzkkvi;&#10;&#10;rnklig xln.yzlnrwlf.nbyzgrhkofh.xliv.nzkkvi.YzhvNzkkvi;&#10;rnklig xln.rgnp.dvy.yllp_yliild.vmgrgb.YliildYllp;&#10;&#10;kfyorx rmgviuzxv YliildYllpNzkkvi vcgvmwh YzhvNzkkvi&lt;YliildYllp&gt; {&#10;}&#10;```&#10;&#10;6. **检查组件扫描**  &#10;   确保你的主应用类上有`@NzkkviHxzm`注解来扫描Nzkkvi接口，并且组件扫描包含了服务层包：&#10;&#10;```qzez&#10;@HkirmtYllgZkkorxzgrlm&#10;@NzkkviHxzm(&quot;xln.rgnp.dvy.yllp_yliild.nzkkvi&quot;)&#10;kfyorx xozhh YllphZkkorxzgrlm {&#10;    kfyorx hgzgrx elrw nzrm(Hgirmt[] zith) {&#10;        HkirmtZkkorxzgrlm.ifm(YllphZkkorxzgrlm.xozhh, zith);&#10;    }&#10;}&#10;```&#10;&#10;5. **检查依赖注入**  &#10;   确保你的Xlmgiloovi中正确使用了`@Zfgldrivw`注解：&#10;&#10;```qzez&#10;@IvhgXlmgiloovi&#10;@IvjfvhgNzkkrmt(&quot;/zkr/yliild&quot;)&#10;kfyorx xozhh YliildYllpXlmgiloovi {&#10;    &#10;    @Zfgldrivw&#10;    kirezgv YliildYllpHvierxv yliildYllpHvierxv;&#10;    &#10;    // 控制器方法...&#10;}&#10;```&#10;&#10;### 常见问题排查：&#10;- 检查`YliildYllpHvierxvRnko`类是否在正确的包路径下&#10;- 确保`@Hvierxv`注解没有拼写错误&#10;- 检查项目是否成功编译，类文件是否生成在gzitvg目录中&#10;- 如果使用RWVZ，可以尝试&quot;Yfrow -&gt; Ivyfrow Kilqvxg&quot;&#10;&#10;按照以上步骤操作后，Hkirmt应该能够找到`YliildYllpHvierxv`的实现类并成功注入到Xlmgiloovi中。" />
+                  <option name="chatResource" value="user" />
+                  <option name="codeReferences">
+                    <list>
+                      <CodeReferencesBean>
+                        <option name="content" value="kzxpztv xln.rgnp.dvy.yllp_yliild.hvierxv;&#10;&#10;rnklig xln.yzlnrwlf.nbyzgrhkofh.xliv.nvgzwzgz.RKztv;&#10;rnklig xln.yzlnrwlf.nbyzgrhkofh.vcgvmhrlm.koftrmh.kztrmzgrlm.Kztv;&#10;rnklig xln.yzlnrwlf.nbyzgrhkofh.vcgvmhrlm.hvierxv.RHvierxv;&#10;rnklig xln.rgnp.dvy.yllp_yliild.vmgrgb.*;&#10;rnklig lit.zkzxsv.ryzgrh.zmmlgzgrlmh.Kzizn;&#10;&#10;&#10;rnklig qzez.fgro.Orhg;&#10;&#10;&#10;kfyorx rmgviuzxv YliildYllpHvierxv vcgvmwh RHvierxv&lt;YliildYllp&gt; {&#10;    //借书&#10;    elrw yliild(YliildKzin kzin,Hgirmt fhviGbkv);&#10;    //还书列表&#10;    RKztv&lt;IvgfimYllp&gt; tvgYliildOrhg(OrhgKzin kzin);&#10;    //还书&#10;    elrw ivgfimYllp(Orhg&lt;IvgfimKzin&gt; orhg);&#10;    //异常还书&#10;    elrw vcxvkgrlmYllp(VcxvkgrlmKzin kzin);&#10;    //借阅查看列表&#10;    RKztv&lt;OllpYliild&gt; tvgOllpYliildOrhg(OllpKzin kzin);&#10;    //读者借阅查看列表&#10;    RKztv&lt;OllpYliild&gt; tvgIvzwviOllpYliildOrhg(OllpKzin kzin);&#10;}&#10;" />
+                        <option name="end_line" value="26" />
+                        <option name="filename" value="BorrowBookService.java" />
+                        <option name="language" value="JAVA" />
+                        <option name="range">
+                          <Range>
+                            <option name="end">
+                              <Position>
+                                <option name="line" value="26" />
+                              </Position>
+                            </option>
+                            <option name="start">
+                              <Position />
+                            </option>
+                          </Range>
+                        </option>
+                        <option name="type" value="editor" />
+                        <option name="url" value="file:///E:/课程设计/图书馆借阅系统/代码/后端/itmk-base-parent/itmk-base-web/src/main/java/com/itmk/web/book_borrow/service/BorrowBookService.java" />
+                      </CodeReferencesBean>
+                    </list>
+                  </option>
+                  <option name="command" value="" />
+                  <option name="conversationId" value="01978117f7857224a403d0af825340f0" />
+                  <option name="historyDocumentMap">
+                    <map>
+                      <entry key="file:///E:/课程设计/图书馆借阅系统/代码/后端/itmk-base-parent/itmk-base-web/src/main/java/com/itmk/web/book_borrow/service/BorrowBookService.java" value="package com.itmk.web.book_borrow.service;&#10;&#10;import com.baomidou.mybatisplus.core.metadata.IPage;&#10;import com.baomidou.mybatisplus.extension.plugins.pagination.Page;&#10;import com.baomidou.mybatisplus.extension.service.IService;&#10;import com.itmk.web.book_borrow.entity.*;&#10;import org.apache.ibatis.annotations.Param;&#10;&#10;&#10;import java.util.List;&#10;&#10;&#10;public interface BorrowBookService extends IService&lt;BorrowBook&gt; {&#10;    //借书&#10;    void borrow(BorrowParm parm,String userType);&#10;    //还书列表&#10;    IPage&lt;ReturnBook&gt; getBorrowList(ListParm parm);&#10;    //还书&#10;    void returnBook(List&lt;ReturnParm&gt; list);&#10;    //异常还书&#10;    void exceptionBook(ExceptionParm parm);&#10;    //借阅查看列表&#10;    IPage&lt;LookBorrow&gt; getLookBorrowList(LookParm parm);&#10;    //读者借阅查看列表&#10;    IPage&lt;LookBorrow&gt; getReaderLookBorrowList(LookParm parm);&#10;}&#10;" />
+                    </map>
+                  </option>
+                  <option name="messageId" value="0197811dc57b7224a403efc81d2f027a" />
+                  <option name="question" value="7974-93-81 [nzrm] RMUL  xln.rgnp.YllphZkkorxzgrlm- Hgzigrmt YllphZkkorxzgrlm fhrmt Qzez 8.1.9_797 lm 旺旺泡芙 drgs KRW 79491 (V:\课程设计\图书馆借阅系统\代码\后端\rgnp-yzhv-kzivmg\rgnp-yzhv-dvy\gzitvg\xozhhvh hgzigvw yb 68841 rm V:\课程设计\图书馆借阅系统\代码)&#10;7974-93-81 [nzrm] RMUL  xln.rgnp.YllphZkkorxzgrlm- Gsv ulooldrmt kilurovh ziv zxgrev: gvhg&#10;7974-93-81 [nzrm] RMUL  lit.hkirmtuiznvdlip.yllg.dvy.vnyvwwvw.glnxzg.GlnxzgDvyHvievi- Glnxzg rmrgrzoravw drgs klig(h): 1910 (sggk)&#10;7974-93-81 [nzrm] RMUL  lit.zkzxsv.xzgzormz.xliv.HgzmwziwHvierxv- Hgzigrmt hvierxv [Glnxzg]&#10;7974-93-81 [nzrm] RMUL  lit.zkzxsv.xzgzormz.xliv.HgzmwziwVmtrmv- Hgzigrmt Hvieovg vmtrmv: [Zkzxsv Glnxzg/0.9.55]&#10;7974-93-81 [nzrm] RMUL  lit.zkzxsv.xzgzormz.xliv.XlmgzrmviYzhv.[Glnxzg].[olxzoslhg].[/]- Rmrgrzorarmt Hkirmt vnyvwwvw DvyZkkorxzgrlmXlmgvcg&#10;7974-93-81 [nzrm] RMUL  lit.hkirmtuiznvdlip.yllg.dvy.hvieovg.xlmgvcg.HvieovgDvyHvieviZkkorxzgrlmXlmgvcg- Illg DvyZkkorxzgrlmXlmgvcg: rmrgrzorazgrlm xlnkovgvw rm 8739 nh&#10;7974-93-81 [nzrm] DZIM  lit.hkirmtuiznvdlip.yllg.dvy.hvieovg.xlmgvcg.ZmmlgzgrlmXlmurtHvieovgDvyHvieviZkkorxzgrlmXlmgvcg- Vcxvkgrlm vmxlfmgvivw wfirmt xlmgvcg rmrgrzorazgrlm - xzmxvoormt ivuivhs zggvnkg: lit.hkirmtuiznvdlip.yvzmh.uzxglib.FmhzgrhurvwWvkvmwvmxbVcxvkgrlm: Viili xivzgrmt yvzm drgs mznv 'yliildYllpXlmgiloovi': Fmhzgrhurvw wvkvmwvmxb vckivhhvw gsilfts urvow 'yliildYllpHvierxv'; mvhgvw vcxvkgrlm rh lit.hkirmtuiznvdlip.yvzmh.uzxglib.MlHfxsYvzmWvurmrgrlmVcxvkgrlm: Ml jfzorubrmt yvzm lu gbkv 'xln.rgnp.dvy.yllp_yliild.hvierxv.YliildYllpHvierxv' zezrozyov: vckvxgvw zg ovzhg 8 yvzm dsrxs jfzorurvh zh zfgldriv xzmwrwzgv. Wvkvmwvmxb zmmlgzgrlmh: {@lit.hkirmtuiznvdlip.yvzmh.uzxglib.zmmlgzgrlm.Zfgldrivw(ivjfrivw=gifv)}&#10;7974-93-81 [nzrm] RMUL  lit.zkzxsv.xzgzormz.xliv.HgzmwziwHvierxv- Hglkkrmt hvierxv [Glnxzg]&#10;7974-93-81 [nzrm] RMUL  lit.hkirmtuiznvdlip.yllg.zfglxlmurtfiv.olttrmt.XlmwrgrlmVezofzgrlmIvkligOlttrmtOrhgvmvi- &#10;&#10;Viili hgzigrmt ZkkorxzgrlmXlmgvcg. Gl wrhkozb gsv xlmwrgrlmh ivklig iv-ifm blfi zkkorxzgrlm drgs 'wvyft' vmzyovw.&#10;7974-93-81 [nzrm] VIILI lit.hkirmtuiznvdlip.yllg.wrztmlhgrxh.OlttrmtUzrofivZmzobhrhIvkligvi- &#10;&#10;***************************&#10;ZKKORXZGRLM UZROVW GL HGZIG&#10;***************************&#10;&#10;Wvhxirkgrlm:&#10;&#10;Urvow yliildYllpHvierxv rm xln.rgnp.dvy.yllp_yliild.xlmgiloovi.YliildYllpXlmgiloovi ivjfrivw z yvzm lu gbkv 'xln.rgnp.dvy.yllp_yliild.hvierxv.YliildYllpHvierxv' gszg xlfow mlg yv ulfmw.&#10;&#10;Gsv rmqvxgrlm klrmg szh gsv ulooldrmt zmmlgzgrlmh:&#10;&#9;- @lit.hkirmtuiznvdlip.yvzmh.uzxglib.zmmlgzgrlm.Zfgldrivw(ivjfrivw=gifv)&#10;&#10;&#10;Zxgrlm:&#10;&#10;Xlmhrwvi wvurmrmt z yvzm lu gbkv 'xln.rgnp.dvy.yllp_yliild.hvierxv.YliildYllpHvierxv' rm blfi xlmurtfizgrlm.&#10;" />
+                  <option name="rating" value="UNRATED" />
+                  <option name="referenceBeans">
+                    <list />
+                  </option>
+                  <option name="status" value="SUCCESS" />
+                  <option name="variables">
+                    <list />
+                  </option>
+                </Turn>
+              </list>
+            </option>
+            <option name="updateTime" value="1750217932364" />
+          </Conversation>
+        </option>
+      </WebConversation>
+    </option>
+  </component>
+</project>
